@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест админ-панели</title>
+</head>
+<body>
+    <h1>Проверка роута /admintver</h1>
+    <p>Откройте консоль браузера (F12) и проверьте:</p>
+    <ol>
+        <li>Перейдите на <a href="http://localhost:8081/admintver">http://localhost:8081/admintver</a></li>
+        <li>Проверьте консоль на наличие ошибок</li>
+        <li>Проверьте вкладку Network - какой статус возвращает запрос</li>
+    </ol>
+    
+    <h2>Проверка в консоли:</h2>
+    <pre>
+// Выполните в консоли браузера:
+console.log('Проверка роутинга...');
+console.log('Текущий путь:', window.location.pathname);
+
+// Проверьте, что React Router работает
+if (window.__REACT_ROUTER__) {
+    console.log('React Router найден');
+} else {
+    console.log('React Router не найден');
+}
+    </pre>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
